@@ -30,3 +30,16 @@ CHRIP is a full-stack social messaging application designed to provide users wit
 ## Development Status
 
 Project planning completed. Initial development setup underway.
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A["User's Browser"] --> B["React Frontend"]
+    B -->|"HTTP requests"| C["Express Backend"]
+    B <-->|"Real-time events"| D["Socket.IO"]
+    C --> E["Application Logic"]
+    D --> E
+    E --> F["Prisma"]
+    F --> G[("PostgreSQL Database")]
+```
