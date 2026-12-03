@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# protection of my repository
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
